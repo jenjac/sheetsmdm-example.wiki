@@ -12,6 +12,37 @@ Configuration profiles needed during Munki bootstrap, or for other purposes can 
    `mdmctl apply profiles -f /path/to/MunkiSettings.mobileconfig`
 
 ## 3. Add an Auto Setup Admin Account User
+You may want to create an Auto Setup Admin Account on all your clients with the same password. To do so, you will create an account and add it to a Blueprint. You can create a Blueprint in the next section.
+1. Get a user account template using mdmctl . 
+   `mdmctl apply users -template > ~/Documents/micromdm/admin.json`
+
+   This will create a template file at `~/Documents/micromdm/admin.json` that you must edit to create the user.
+2. Fill in the template like the one below, putting in the values that you want to use, and save the file.
+```json
+{
+  "user_shortname": "admin",
+  "user_longname": "Administrator",
+  "hidden": false
+}
+```
+3. Apply the user to micromdm with a password using mdmctl  
+   `mdmctl apply users -f ~/Documents/micromdm/admin.json -password password`
+
+   The value for the "-password" parameter will be the account password for the created admin account.
+4. After applying the user, the account information and password will be stored in the micromdm database.  The admin.json file on your technician machine will also be modified with the same information stored in the database. You don't have to keep the admin.json file at this point, but if you inspect it, it should look similar to this file generated using the password "password".
+```json
+{
+  "uuid": "e2fc5dbe-8d02-430f-82b6-f07b6f74bf1c",
+  "udid": "",
+  "user_id": "",
+  "user_shortname": "admin",
+  "user_longname": "Administrator",
+  "auth_token": "",
+  "password_hash": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJQyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9uPSIxLjAiPjxkaWN0PjxrZXk+U0FMVEVELVNIQTUxMi1QQktERjI8L2tleT48ZGljdD48a2V5PmVudHJvcHk8L2tleT48ZGF0YT5rcE1LM2syTjZiakZpMDZCSk05ZDUyWEsvWW1VNG5ueCtPZHRsOFhvbDkybzM0QnFMUHZESVBpMFdhWkFudzBPNlZNM21zUFBIQXdYY0tyZEpURzIvd3VLMVExNlIva0EvK3JlWGlhQ0JoOFAzTHhGZER0aXF2WUN5UVF1SU5OM2tEdFZnSlFCZVBlUEhXVUlDTkVvZUFpNWxoTThld0FzbUh3SWJsclJHRmc9PC9kYXRhPjxrZXk+aXRlcmF0aW9uczwva2V5PjxpbnRlZ2VyPjM1MjE2PC9pbnRlZ2VyPjxrZXk+c2FsdDwva2V5PjxkYXRhPmNmUitYbWZQVXpZTWV1U204Q1d0cVoxVVJQaFI3Qy9yVnlKUHRQNk41bE09PC9kYXRhPjwvZGljdD48L2RpY3Q+PC9wbGlzdD4K",
+  "hidden": false
+}
+```
+
 ## 4. Add a Blueprint
 ## 5. Add a DEP Profile
 ## 6. Add a DEP AutoAssigner
