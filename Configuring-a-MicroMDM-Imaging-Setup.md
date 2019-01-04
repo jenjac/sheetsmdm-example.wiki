@@ -1,3 +1,5 @@
+Setting up your micromdm server in the following way will create a "Set it and forget it" type scenario for configuring your Apple devices out of the box.
+
 ## 1. Add a Bootstrap Package
 To bootstrap management tools such as Munki, you have to upload the package to micromdm.  Packages deployed using MDM must be signed.  You can sign packages during upload if you have a valid signing identity installed on your technician computer.
 1. Upload a package using mdmctl  
@@ -44,5 +46,38 @@ You may want to create an Auto Setup Admin Account on all your clients with the 
 ```
 
 ## 4. Add a Blueprint
+In order to have micromdm perform the needed tasks for an Imaging like setup, when a device enrolls, you will have to set up a Blueprint.
+1. Get a blueprint template using mdmctl . 
+   `mdmctl apply blueprints -template > ~/Documents/micromdm/blueprint.json`
+
+   This will create a template file at `~/Documents/micromdm/blueprint.json` that you must edit to create the blueprint.
+2. Fill in the template like the one below, putting in the values that you want to use, and save the file.
+```json
+{
+  "uuid": "1f10c27d-6d4b-4332-ad10-ec94d25b7f36",
+  "name": "exampleName",
+  "install_application_manifest_urls": [
+    "https://your.server.url/repo/exampleAppManifest.plist"
+  ],
+  "profile_ids": [
+    "com.example.my.profile"
+  ],
+  "user_uuids": [
+    "your-admin-account-uuid"
+  ],
+  "skip_primary_setup_account_creation": true,
+  "set_primary_setup_account_as_regular_user": false,
+  "apply_at": [
+    "Enroll"
+  ]
+}
+```
+   Don't use the example template shown on this page directly. Always generate a template using the command in step one. Generating a template will create a new Blueprint uuid automatically, and it will fill in your own server url into the "install_application_manifest_urls" example.
+
+3. Edit the "name" item.
+4. Edit the "install_application_manifest_urls" item to include the path to the manifest for your bootstrap package that you created in the "Add a Bootstrap Package" section. If you can't remember the path you can use this command:  
+   `mdmctl get apps`
+5. Edit the "profile_ids" item to include the ids of any configuration profiles uploaded and needed during bootstrap that you uploaded in the "Add Configuration Profiles" section. If you don't know the ids you can view them using this command:  
+   `mdmctl get profiles`
 ## 5. Add a DEP Profile
 ## 6. Add a DEP AutoAssigner
