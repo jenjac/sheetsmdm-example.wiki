@@ -73,7 +73,7 @@ To connect your micromdm instance to DEP, follow these steps. Described in more 
 
 1. Extract the public key which you will need to upload, using mdmctl  
    `mdmctl get dep-tokens -export-public-key ~/Documents/micromdm/DEP_Public_key.pem`
-2. Go to the DEP portal and create a "MDM Server" (as its called in the DEP poral) record. You will be prompted to upload the public key. Once you successfully create the server, you'll be offered a new download - a file ending .p7m. This files contains the encrypted DEP tokens.
+2. Go to the DEP portal and create a "MDM Server" (as its called in the DEP portal) record. You will be prompted to upload the public key. Once you successfully create the server, you'll be offered a new download - a file ending .p7m. This files contains the encrypted DEP tokens.
 3. Import the downloaded p7m file using mdmctl  
    `mdmctl apply dep-tokens -import ~/Downloads/MY_DEP_TOKEN.p7m`
 
