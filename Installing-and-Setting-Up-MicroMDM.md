@@ -8,6 +8,8 @@ This page describes the steps needed to get a test instance of micromdm up and r
 5. Get and apply a Push Certificate.
 6. Get and apply a DEP Token.
 
+[[Setting Up a MicroMDM Instance]]
+
 ### Configuration Overview
 1. Add a Bootstrap package.
 2. Add Configuration Profiles.
@@ -16,5 +18,4 @@ This page describes the steps needed to get a test instance of micromdm up and r
 5. Add a DEP Profile.
 6. Add a DEP AutoAssigner.
 
-[[Setting Up MicroMDM]]
 [[Configuring a DEP Imaging Setup]]
