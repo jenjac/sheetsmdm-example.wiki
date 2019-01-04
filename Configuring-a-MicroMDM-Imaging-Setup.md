@@ -77,7 +77,16 @@ In order to have micromdm perform the needed tasks for an Imaging like setup, wh
 3. Edit the "name" item.
 4. Edit the "install_application_manifest_urls" item to include the path to the manifest for your bootstrap package that you created in the "Add a Bootstrap Package" section. If you can't remember the path you can use this command:  
    `mdmctl get apps`
-5. Edit the "profile_ids" item to include the ids of any configuration profiles uploaded and needed during bootstrap that you uploaded in the "Add Configuration Profiles" section. If you don't know the ids you can view them using this command:  
+5. Edit the "profile_ids" item to include the ids of any configuration profiles uploaded and needed during bootstrap that you uploaded in the "Add Configuration Profiles" section. If you don't want to apply any profiles you can make the value an empty array `"profile_ids": []`.  
+If you don't know the ids you can view them using this command:  
    `mdmctl get profiles`
+6. Edit the "user_uuids" item to include the ids of any admin users that you created in the "Add an Auto Setup Admin Account User" section. If you don't want to apply any users you can make the value an empty array `"user_uuids": []`.  
+If you don't know the uuids you can view them using this command:  
+   `mdmctl get users`
+7. Set the "primary_setup_account" values as needed.  
+   Setting `"skip_primary_setup_account_creation"` to true will skip the user account setup screen in Setup Assistant if desired so users can log in using a directory account.  
+   Setting `"set_primary_setup_account_as_regular_user"` to true will allow the user account setup screen in Setup Assistant but the created account will be a standard user.
+8. Make sure the file is saved, and upload the Blueprint to micromdm using mdmctl   
+   `mdmctl apply blueprints -f ~/Documents/micromdm/blueprint.json`
 ## 5. Add a DEP Profile
 ## 6. Add a DEP AutoAssigner
