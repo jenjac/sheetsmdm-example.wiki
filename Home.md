@@ -1,5 +1,7 @@
 This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how to, for installing and setting up micromdm as presented at GusDay 2019.
 
+To learn more about micromdm, visit [micromdm.io](https://micromdm.io)
+
 For an overview of the future of Mac Management and why a solution like micromdm is becoming more and more valuable, I would suggest watching this presentation given by Graham Gilbert:
 [What's next? A Look into the Crystal Ball of Managing macOS](https://youtu.be/iAB-d37elB8)
 
