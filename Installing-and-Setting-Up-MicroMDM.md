@@ -1,4 +1,4 @@
-This page will describe the steps needed to get a test instance of micromdm up and running.
+This page describes the steps needed to get a test instance of micromdm up and running.
 
 ### Test Setup Overview
 1. Download the micromdm binary.
