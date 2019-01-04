@@ -79,4 +79,7 @@ To connect your micromdm instance to DEP, follow these steps. Described in more 
 
    `MY_DEP_TOKEN` refers to the file you downloaded in Step 2.
 
-To finish setting up your micromdm setup continue to [[Configuring a MicroMDM Imaging Setup]]
+
+***
+To continue your micromdm setup go to [[Configuring a MicroMDM Imaging Setup]]
+***
