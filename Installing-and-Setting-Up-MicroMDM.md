@@ -5,3 +5,11 @@
 4. Start the micromdm server.
 5. Get and apply a Push Certificate.
 6. Get and apply a DEP Token.
+
+### Test Configuration Overview
+1. Add a Bootstrap package.
+2. Add Configuration Profiles.
+3. Add a Auto Setup Admin Account User.
+4. Add a Blueprint.
+5. Add a DEP Profile.
+6. Add a DEP AutoAssigner.
