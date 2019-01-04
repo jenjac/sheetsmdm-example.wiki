@@ -5,6 +5,8 @@ This Repo has been set up to host an example Google Sheets interface for micromd
 [[Installing and Setting Up MicroMDM|Installing and Setting Up MicroMDM]]  
 Setting up your own SheetsMDM interface
 
+If you run through these steps, and you come across any errors or have issues, please file an Issue in this repo and I will make any necessary changes.
+
 ### Further Research
 To learn more about micromdm, visit [micromdm.io](https://micromdm.io)
 
