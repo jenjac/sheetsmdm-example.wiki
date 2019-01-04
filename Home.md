@@ -1,4 +1,4 @@
-This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how-to for installing and setting up micromdm as presented at GusDay 2019.
+This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how-to for installing and setting up micromdm as presented at [GusDay 2019](http://engage.augsburg.edu/gusday2019).
 
 ### Uses for micromdm
 At a basic level, micromdm can be used to replace NetBoot scenarios that installed configuration packages onto a fresh copy of macOS in order to configure the computer for your environment.  This is especially needed, as Apple is phasing out support for NetBoot on newer hardware.
