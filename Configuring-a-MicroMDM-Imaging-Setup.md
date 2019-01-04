@@ -125,4 +125,10 @@ The protocol reference document lists all of the options for "skip_setup_items" 
    IMPORTANT: Take note of the output after importing the profile.  It should look something like this:  
    `Defined DEP Profile with UUID 02E61ACD1BA06171ED25AAC1ED02F672`  
    You will use the UUID in the next section.
+
 ## 6. Add a DEP AutoAssigner
+A key component to the "Set it and forget it" scenario is the DEP AutoAssigner. It will set up micromdm to auto-assign a DEP profile to newly assigned devices. Working in conjunction with the feature in Apple School Manager to auto-assign devices to a particular MDM, setting the DEP AutoAssigner can enable your newly acquired devices to all auto-enroll and be configured how you want, without changing another setting from this point on!
+1. Set the auto assigner using mdmctl  
+   `mdmctl apply dep-autoassigner -filter=”*” -uuid=UNIQUEID`
+
+   `UNIQUEID` refers to the UUID of the DEP profile applied in the last section.
