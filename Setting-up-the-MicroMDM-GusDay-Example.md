@@ -18,4 +18,4 @@ The presentation at GusDay 2019 covers the topics below in order.
 5. Add a DEP Profile.
 6. Add a DEP AutoAssigner.
 
-[[Configuring a DEP Imaging Setup]]
+[[Configuring a MicroMDM Imaging Setup]]
