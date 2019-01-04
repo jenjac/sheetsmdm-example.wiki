@@ -78,3 +78,5 @@ To connect your micromdm instance to DEP, follow these steps. Described in more 
    `mdmctl apply dep-tokens -import ~/Downloads/MY_DEP_TOKEN.p7m`
 
    `MY_DEP_TOKEN` refers to the file you downloaded in Step 2.
+
+To finish setting up your micromdm setup continue to [[Configuring a MicroMDM Imaging Setup]]
