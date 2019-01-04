@@ -18,14 +18,14 @@ This page describes the steps needed to get a test instance of micromdm up and r
 
 # Setup
 
-## Download and Install the micromdm Binaries
+## 1. Download and Install the micromdm Binaries
 1. Download the latest zip from the micromdm GitHub repo [Here](https://github.com/micromdm/micromdm/releases)
 2. Unzip the file.
 3. Move the appropriate binaries to /usr/local/bin  
    `cp ~/Downloads/build/darwin/mdmctl /usr/local/bin`  
    `cp ~/Downloads/build/darwin/micromdm /usr/local/bin`
 
-## Download, Install and Start ngrok
+## 2. Download, Install and Start ngrok
 The ngrok tool is used to create a secure tunnel to your test machine, so mdm clients can interact with your test server without having to set up all the DNS and Firewall rules.
 
 1. Download the latest zip from ngrok using Step 1 [Here](https://ngrok.com/download)
