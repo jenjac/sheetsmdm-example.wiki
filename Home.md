@@ -20,7 +20,7 @@ The capabilities of MDM are based on Apple's MDM Protocol.  As you are working w
 
 All the information you need to set up and use micromdm is available at [micromdm.io](https://micromdm.io).
 
-For additional help with micromdm I strongly suggest joining the #micromdm channel in the MacAdmins Slack.
+For additional help I strongly suggest joining the #micromdm channel in the MacAdmins Slack.
 
 [Join micromdm on Slack](https://macadmins.herokuapp.com/)
 
