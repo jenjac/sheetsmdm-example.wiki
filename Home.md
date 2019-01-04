@@ -5,6 +5,7 @@ To learn more about micromdm, visit [micromdm.io](https://micromdm.io)
 For an overview of the future of Mac Management and why a solution like micromdm is becoming more and more valuable, I would suggest watching this presentation given by Graham Gilbert:
 [What's next? A Look into the Crystal Ball of Managing macOS](https://youtu.be/iAB-d37elB8)
 
-[[Installing and Setting Up MicroMDM|Installing and Setting Up MicroMDM]]
+### To follow along with the GusDay 2019 Presentation, use the wiki links below:
 
+[[Installing and Setting Up MicroMDM|Installing and Setting Up MicroMDM]]  
 Setting up your own SheetsMDM interface
