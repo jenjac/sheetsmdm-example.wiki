@@ -134,5 +134,5 @@ A key component to the "Set it and forget it" scenario is the DEP AutoAssigner. 
    `UNIQUEID` refers to the UUID of the DEP profile applied in the last section.
 
 ***
-Now that you have your server set up, you will want to assign a device for testing. Instructions are included in the next section: [Assigning a Test Client]
+Now that you have your server set up, you will want to assign a device for testing. Instructions are included in the next section: [[Assigning a Test Client]]
 ***
