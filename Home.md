@@ -1,9 +1,13 @@
 This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how-to for installing and setting up micromdm as presented at GusDay 2019.
 
+### Further Research
 To learn more about micromdm, visit [micromdm.io](https://micromdm.io)
 
 For an overview of the future of Mac Management and why a solution like micromdm is becoming more and more valuable, I would suggest watching this presentation given by Graham Gilbert:
 [What's next? A Look into the Crystal Ball of Managing macOS](https://youtu.be/iAB-d37elB8)
+
+The capabilities of MDM are based on Apple's MDM Protocol.  As you are working with devices using MDM, it will be most helpful to have a good understanding of the protocol.  Here is the link:
+[MDM Protocol Reference](https://developer.apple.com/business/documentation/MDM-Protocol-Reference.pdf)
 
 ### To follow along with the GusDay 2019 Presentation, use the wiki links below:
 
