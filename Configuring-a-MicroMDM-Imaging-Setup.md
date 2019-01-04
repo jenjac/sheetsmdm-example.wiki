@@ -111,10 +111,18 @@ In order to get your clients to enroll to your micromdm server at activation, yo
   "org_magic": "(Optional)",
   "anchor_certs": [],
   "supervising_host_certs": [],
-  "skip_setup_items": ["AppleID", "Android"],
+  "skip_setup_items": ["AppleID","Biometric","Diagnostics","DisplayTone","Location","Passcode","Payment","Privacy","Restore","SIMSetup","Siri","TOS","Zoom","Android","HomeButtonSensitivity","iMessageAndFaceTime","OnBoarding","ScreenTime","SoftwareUpdate","WatchMigration","Appearance","FileVault","iCloudDiagnostics","iCloudStorage","Registration","ScreenSaver","TapToSetup","TVHomeScreenSync","TVProviderSignIn","TVRoom"],
   "department": "(Optional) support@example.com",
   "devices": []
 }
 ```
-The parameters should be familiar to those who have worked with MDM before. For a more detailed explanation refer to the 
+The parameters should be familiar to those who have worked with MDM before. For a more detailed explanation refer to the [MDM Protocol Reference](https://developer.apple.com/business/documentation/MDM-Protocol-Reference.pdf).
+
+The protocol reference document lists all of the options for "skip_setup_items" as they are made available.  I have included all the options that are currently available in the example above. So applying a profile with those options would currently skip all setup screens. Options that don't apply to a particular type of device are ignored by the device.
+
+3. Make sure the file is saved, and upload the DEP profile to micromdm using mdmctl   
+   `mdmctl apply dep-profiles -f ~/Documents/micromdm/dep.json`  
+   IMPORTANT: Take note of the output after importing the profile.  It should look something like this:  
+   `Defined DEP Profile with UUID 02E61ACD1BA06171ED25AAC1ED02F672`  
+   You will use the UUID in the next section.
 ## 6. Add a DEP AutoAssigner
