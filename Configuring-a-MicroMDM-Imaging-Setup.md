@@ -1,4 +1,4 @@
-Setting up your micromdm server in the following way will create a "Set it and forget it" type scenario for configuring your Apple devices out of the box.
+Setting up your micromdm server in the following way will create a "Set it and forget it" type scenario for configuring your Apple devices out of the box.  Especially if you use the option in "Apple School Manager" to auto-assign devices to a particular MDM Server.
 
 ## 1. Add a Bootstrap Package
 To bootstrap management tools such as Munki, you have to upload the package to micromdm.  Packages deployed using MDM must be signed.  You can sign packages during upload if you have a valid signing identity installed on your technician computer.
