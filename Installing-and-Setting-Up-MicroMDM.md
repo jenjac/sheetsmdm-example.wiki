@@ -43,12 +43,14 @@ The ngrok tool is used to create a secure tunnel to your test machine, so mdm cl
 The mdmctl tool acts as a command line interface to micromdm.  We will use it to set up and configure your micromdm instance.  For help using the mdmctl tool mdmctl with the "-h" option.
 
 1. Configure mdmctl to connect to your micromdm instance through the ngrok tunnel.  
-   `mdmctl config set -api-token SUPER_SECRET_TOKEN -name UNIQUE_NAME -server-url NGROK_URL`  
+   `mdmctl config set -api-token SUPER_SECRET_TOKEN -name UNIQUE_NAME -server-url NGROK_URL`
+
    `SUPER_SECRET_TOKEN` is a strong password that will be used to send all interface calls to your micromdm server instance.  
    `UNIQUE_NAME` is any name to identify your server in the mdmctl config.  
    `NGROK_URL` is the url presented when starting ngrok.
 2. Set the newly configured server item as active in mdmctl.  
-   `mdmctl config switch -name UNIQUE_NAME`  
+   `mdmctl config switch -name UNIQUE_NAME`
+
    Use the `UNIQUE_NAME` value that you entered in the previous command.
 
 ## 4. Start the micromdm Server
