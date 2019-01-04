@@ -88,5 +88,33 @@ If you don't know the uuids you can view them using this command:
    Setting `"set_primary_setup_account_as_regular_user"` to true will allow the user account setup screen in Setup Assistant but the created account will be a standard user.
 8. Make sure the file is saved, and upload the Blueprint to micromdm using mdmctl   
    `mdmctl apply blueprints -f ~/Documents/micromdm/blueprint.json`
+
 ## 5. Add a DEP Profile
+In order to get your clients to enroll to your micromdm server at activation, you will have to set up a DEP profile.
+1. Get a DEP profile template using mdmctl . 
+   `mdmctl apply dep-profiles -template > ~/Documents/micromdm/dep.json`
+
+   This will create a template file at `~/Documents/micromdm/dep.json` that you must edit to create the DEP profile.
+2. Fill in the template like the one below, putting in the values that you want to use, and save the file.
+```json
+{
+  "profile_name": "(Required) Human readable name",
+  "url": "https://mymdm.example.org/mdm/enroll",
+  "allow_pairing": true,
+  "is_supervised": false,
+  "is_multi_user": false,
+  "is_mandatory": false,
+  "await_device_configured": false,
+  "is_mdm_removable": true,
+  "support_phone_number": "(Optional) +1 408 555 1010",
+  "support_email_address": "(Optional) support@example.com",
+  "org_magic": "(Optional)",
+  "anchor_certs": [],
+  "supervising_host_certs": [],
+  "skip_setup_items": ["AppleID", "Android"],
+  "department": "(Optional) support@example.com",
+  "devices": []
+}
+```
+The parameters should be familiar to those who have worked with MDM before. For a more detailed explanation refer to the 
 ## 6. Add a DEP AutoAssigner
