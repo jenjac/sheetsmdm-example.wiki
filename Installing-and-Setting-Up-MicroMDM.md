@@ -20,6 +20,14 @@ This page describes the steps needed to get a test instance of micromdm up and r
 
 ## Download and Install the micromdm Binaries
 1. Download the latest zip from the micromdm GitHub repo [Here](https://github.com/micromdm/micromdm/releases)
-2. Unzip the file and move the appropriate binaries to /usr/local/bin
+2. Unzip the file.
+3. Move the appropriate binaries to /usr/local/bin  
+   `cp ~/Downloads/build/darwin/mdmctl /usr/local/bin`  
+   `cp ~/Downloads/build/darwin/micromdm /usr/local/bin`
 
-
+## Download, Install and Start ngrok
+1. Download the latest zip from the micromdm GitHub repo [Here](https://github.com/micromdm/micromdm/releases)
+2. Unzip the file.
+3. Move the appropriate binaries to /usr/local/bin  
+   `cp ~/Downloads/build/darwin/mdmctl /usr/local/bin`  
+   `cp ~/Downloads/build/darwin/micromdm /usr/local/bin`
