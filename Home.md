@@ -7,10 +7,9 @@ micromdm can also be used to run any MDM commands supported by [Apple's MDM Prot
 
 And it's API can be used to integrate the capabilities of MDM with many other solutions!
 
-### To follow along with the GusDay 2019 Presentation, use the wiki links below:
+### To follow along with the GusDay 2019 Presentation, use the wiki link below:
 
-[[Installing and Setting Up MicroMDM|Installing and Setting Up MicroMDM]]  
-Setting up your own SheetsMDM interface
+[[MicroMDM GusDay Example Setup]]
 
 If you run through these steps, and you come across any errors or have problems, please file an [Issue](https://github.com/jenjac/sheetsmdm-example/issues) in this repo and I will make any necessary changes.
 
