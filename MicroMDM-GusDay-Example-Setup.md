@@ -1,4 +1,4 @@
-This page describes the steps needed to get a test instance of micromdm up and running.
+The presentation at GusDay 2019 covers the topics below in order.
 
 ### Setup Overview
 1. Download and install the micromdm binaries.
