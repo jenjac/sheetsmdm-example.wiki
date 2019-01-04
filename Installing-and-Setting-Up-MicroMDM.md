@@ -1,3 +1,5 @@
+This page will describe the steps needed to get a test instance of micromdm up and running.
+
 ### Test Setup Overview
 1. Download the micromdm binary.
 2. Download and start ngrok.
@@ -13,3 +15,4 @@
 4. Add a Blueprint.
 5. Add a DEP Profile.
 6. Add a DEP AutoAssigner.
+
