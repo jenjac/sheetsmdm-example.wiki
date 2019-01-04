@@ -1,8 +1,8 @@
 This page describes the steps needed to get a test instance of micromdm up and running.
 
 ### Test Setup Overview
-1. Download the micromdm binary.
-2. Download and start ngrok.
+1. Download and install the micromdm binaries.
+2. Download, install and start ngrok.
 3. Configure mdmctl, the micromdm command line tool.
 4. Start the micromdm server.
 5. Get and apply a Push Certificate.
