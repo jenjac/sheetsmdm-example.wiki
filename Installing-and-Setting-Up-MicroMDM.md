@@ -16,3 +16,10 @@ This page describes the steps needed to get a test instance of micromdm up and r
 5. Add a DEP Profile.
 6. Add a DEP AutoAssigner.
 
+# Setup
+
+## Download and Install the micromdm Binaries
+1. Download the latest zip from the micromdm GitHub repo [Here](https://github.com/micromdm/micromdm/releases)
+2. Unzip the file and move the appropriate binaries to /usr/local/bin
+
+
