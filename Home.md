@@ -1,4 +1,4 @@
-This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how to, for installing and setting up micromdm as presented at GusDay 2019.
+This Repo has been set up to host an example Google Sheets interface for micromdm, and to give a quick how-to for installing and setting up micromdm as presented at GusDay 2019.
 
 To learn more about micromdm, visit [micromdm.io](https://micromdm.io)
 
@@ -9,3 +9,10 @@ For an overview of the future of Mac Management and why a solution like micromdm
 
 [[Installing and Setting Up MicroMDM|Installing and Setting Up MicroMDM]]  
 Setting up your own SheetsMDM interface
+
+### Getting Help
+For additional help with micromdm I strongly suggest joining the #micromdm channel in the MacAdmins Slack.
+
+[Join micromdm on Slack](https://macadmins.herokuapp.com/)
+
+I am an active member of the #micromdm channel, and can help answer questions directly.  And most of the contributors to micromdm are also very active on that channel and have been immensely helpful!
