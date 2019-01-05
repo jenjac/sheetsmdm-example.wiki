@@ -29,4 +29,8 @@ The presentation at GusDay 2019 covers the topics below in order.
 1. Munki
 2. Snipe-IT
 3. Slack
-4. Amazon Alexa
+4. IFTTT
+5. Amazon Alexa
+6. iOS Shortcuts
+
+The possibilities are endless!
