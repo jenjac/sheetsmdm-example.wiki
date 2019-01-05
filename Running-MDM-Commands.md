@@ -43,5 +43,5 @@ Check out the other scripts in the `./tools/api/commands` directory and test the
 The scripts all conform to [Apple's MDM Protocol](https://developer.apple.com/business/documentation/MDM-Protocol-Reference.pdf). So a script can be developed for any command that Apple supports.  So feel free to [contribute](https://github.com/micromdm/micromdm/blob/master/CONTRIBUTING.md) to the micromdm repo and add more scripts!
 
 ***
-To check out a Graphical interface that can be used to run MDM commands with micromdm, and more, please continue to the next section: [[Setting up and Using SheetsMDM]]
+To check out a Graphical interface that can be used to run MDM commands with micromdm, and more, please continue to the next section: [[Setting up SheetsMDM]]
 ***
