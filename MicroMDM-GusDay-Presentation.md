@@ -23,7 +23,8 @@ The presentation at GusDay 2019 covers the topics below in order.
 ### Testing Overview
 1. [[Assigning a Test Device]]
 2. [[Running MDM Commands]]
-3. [[Setting up and Using SheetsMDM]]
+3. [[Setting up SheetsMDM]]
+4. [[Using SheetsMDM]]
 
 ### Other Integrations
 1. Munki
