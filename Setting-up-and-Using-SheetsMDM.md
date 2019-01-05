@@ -1,1 +1,1 @@
-SheetsMDM
+SheetsMDM is a Google Apps Script interface for MicroMDM that 
