@@ -41,5 +41,5 @@ The `doGet` function handles special integrations, like the Munki integrations.
 NOTE: Each time you make a change to your web app script, you will have to re-publish the script using a new version, in order for your web app to reflect the changes.
 
 ***
-To learn more about the Munki integrations that I have created, continue to the next section: [[Munki Integrations]]
+To learn more about the integrations that I have created, continue to the next section: [[Integrations]]
 ***
