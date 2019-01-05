@@ -41,3 +41,9 @@ Now that you have an active web app, you will need to restart your MicroMDM serv
    `sudo micromdm serve -server-url=NGROK_URL -api-key SUPER_SECRET_TOKEN -filerepo /Users/USERNAME/Documents/micromdm/filerepo -command-webhook-url YOUR_WEBAPP_URL -tls=false`
 
    `YOUR_WEBAPP_URL` refers to the url that you copied in the last section.
+
+Your SheetsMDM web app is now set up, and connected to your server!
+
+***
+To find out what you can do with SheetsMDM, continue to the next section: [[Using SheetsMDM]]
+***
