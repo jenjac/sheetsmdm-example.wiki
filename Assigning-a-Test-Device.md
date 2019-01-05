@@ -6,3 +6,4 @@ Once you assign a device, you can start it up, and watch the enrollment take pla
 
 ***
 To discover more of what you can do with micromdm after a device is enrolled, continue to [[Running MDM Commands]].
+***
