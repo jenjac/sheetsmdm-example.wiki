@@ -3,8 +3,18 @@ The open API of MicroMDM and the Command Webhook functionality provide easy inte
 ## Munki Integrations
 In the SheetsMDM interface, and code, I have developed a way to create a "nopkg" item in Munki that sends a call to the SheetsMDM web app requesting a VPP app get installed. I have also developed an installer package that can be sent out to a Munki client through MDM that starts the install of a particular Munki package on-demand.
 
-To use these integrations, follow the steps below:
-1. 
+### Installing VPP Apps Using "nopkg" Items
+To use this integration, follow the steps below:
+1. Download the plists from the repo [Here](https://github.com/jenjac/sheetsmdm-example/tree/master/nopkgs).
+2. Replace the `YOUR_WEBAPP_URL` text in each plist with the url of your SheetsMDM web app.
+3. Add the nopkgs to your Munki repo, and to a manifest for a test client.
+4. Choose to install the package using the "Managed Software Center" application.
+
+The post-install script for the nopkg item will send a request to your SheetsMDM web app, and the `doGet` function in the `responses.gs` file will process the request, and send an InstallApplication command to the device to start the install of the VPP app.
+
+You can create as many of these "nopkg" items as you want. You just have to update the app information to reflect a different VPP app, and put in a different app ID, from the app store.
+
+The `VPP_Install_All_Assigned` nopkg sends "all_assigned" to the web app in place of an app ID, and causes the script to query the VPP token for all apps assigned to that serial number and sends an InstallApplication command for all the apps, one after another.
 
 ## Snipe-IT Integrations
 
