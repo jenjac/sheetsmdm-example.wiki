@@ -9,7 +9,7 @@ And it's API can be used to integrate the capabilities of MDM with many other so
 
 ### To follow along with the GusDay 2019 Presentation, use the wiki link below:
 
-[[Setting up the MicroMDM GusDay Example]]
+[[MicroMDM GusDay Example]]
 
 If you run through these steps, and you come across any errors or have problems, please file an [Issue](https://github.com/jenjac/sheetsmdm-example/issues) in this repo and I will make any necessary changes.
 
