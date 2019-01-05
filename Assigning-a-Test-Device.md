@@ -10,7 +10,7 @@ Once you assign a device, you can start it up, and watch the enrollment take pla
 1. All micromdm activity will be displayed in the Terminal window in which you ran the "micromdm serve" command.
 2. You can view API call information in the Terminal window in which you started "ngrok".
 3. You can view detailed API call information in the "ngrok Web Interface" on the client on which ngrok and micromdm are running.
-4. After you set up SheetsMDM you can view detailed device response data on the "Device Responses" sheet.
+4. After you set up [[SheetsMDM|Setting Up and Using SheetsMDM]] you can view detailed device response data on the "Device Responses" sheet.
 
 ***
 To discover more of what you can do with micromdm after a device is enrolled, continue to [[Running MDM Commands]].
