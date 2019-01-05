@@ -1,4 +1,4 @@
-After a device is enrolled, you can use micromdm to run MDM commands on the device.  Commands are invoked through the API, meaning they can be invoked using any method that can send HTTP request.
+After a device is enrolled, you can use micromdm to run MDM commands on the device.  Commands are invoked through the API, meaning they can be invoked using any method that can send HTTP requests.
 
 The micromdm repo contains bash scripts that invoke commands using "curl". I will go over using these scripts below.
 
