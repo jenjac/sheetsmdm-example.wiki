@@ -38,4 +38,6 @@ After the script files are in place in your Google Apps Script project, you will
 Now that you have an active web app, you will need to restart your MicroMDM server and give it your web app url using the "-command-webhook-url" option.
 1. Stop your running server in its Terminal window.
 2. Use the same command to start the server that you used before, but add the command-webhook-url parameter before the tls parameter.  
-   ``
+   `sudo micromdm serve -server-url=NGROK_URL -api-key SUPER_SECRET_TOKEN -filerepo /Users/USERNAME/Documents/micromdm/filerepo -command-webhook-url YOUR_WEBAPP_URL -tls=false`
+
+   `YOUR_WEBAPP_URL` refers to the url that you copied in the last section.
