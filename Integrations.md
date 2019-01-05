@@ -16,6 +16,21 @@ You can create as many of these "nopkg" items as you want. You just have to upda
 
 The `VPP_Install_All_Assigned` nopkg sends "all_assigned" to the web app in place of an app ID, and causes the script to query the VPP token for all apps assigned to that serial number and sends an InstallApplication command for all the apps, one after another.
 
+If a license tracked by the VPP token set up in SheetsMDM is assigned to the device serial, it will install! This works especially well because SheetsMDM is set up to auto-assign a set of VPP apps to every device that enrolls.
+
+### Running a Munki Package On-Demand Using MDM
+1. Clone the sheetsmdm-example repo to your technician machine.  
+   `cd ~/Documents`  
+   `git clone https://github.com/jenjac/sheetsmdm-example.git`
+2. Open the `packages` directory at `~/Documents/sheetsmdm-example/packages`.
+3. Edit the `postinstall` files in each of the packages scripts directories and replace `YOUR_WEBAPP_URL` with the url of your SheetsMDM web app, and save the files. (The "Terminal Command" package will be used in a later integration)
+4. Generate a payload-free package for each of the items using these Terminal commands as an example:
+```bash
+pkgbuild --identifier com.company.mdm_munki_install --nopayload --scripts "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/scripts" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg"
+productbuild --package "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg"
+mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg" -sign  -upload
+```
+
 ## Snipe-IT Integrations
 
 ## Other Integrations
