@@ -35,3 +35,5 @@ The presentation at GusDay 2019 covers the topics below in order.
 6. iOS Shortcuts
 
 The possibilities are endless!
+
+[[Integrations]]
