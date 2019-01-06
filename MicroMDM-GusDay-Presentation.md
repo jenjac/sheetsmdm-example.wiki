@@ -28,11 +28,14 @@ The presentation at GusDay 2019 covers the topics below in order.
 
 ### Other Integrations
 1. Munki
-2. Snipe-IT
-3. Slack
-4. IFTTT
-5. Amazon Alexa
-6. iOS Shortcuts
+2. Crypt
+3. Sal
+4. Kolide Fleet
+5. Snipe-IT
+6. Slack
+7. IFTTT
+8. Amazon Alexa
+9. iOS Shortcuts
 
 The possibilities are endless!
 
