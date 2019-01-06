@@ -47,7 +47,10 @@ Now you are ready to test it out!
 When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
 
 ## Other Integrations
-* Snipe-IT
+* [Crypt](https://github.com/grahamgilbert/crypt)
+* [Sal](https://github.com/salopensource/sal)
+* [Kolide Fleet](https://github.com/kolide/fleet)
+* [Snipe-IT](https://github.com/snipe/snipe-it)
 * Slack
 * IFTTT
 * Amazon Alexa
