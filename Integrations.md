@@ -51,4 +51,4 @@ When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pk
 * Slack
 * IFTTT
 * Amazon Alexa
-* iOS Shortcuts
+* [iOS Shortcuts](https://wardsparadox.github.io/2018/09/20/force-a-dep-sync-from-your-phone/)
