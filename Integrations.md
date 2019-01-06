@@ -48,7 +48,7 @@ You do not need to add the `mdm-invoked` manifest as an included manifest to any
 Now you are ready to test it out!
 1. In your SheetsMDM spreadsheet select the "SheetsMDM" menu, then "Run Commands" and select "Invoke Munki Install".
 2. A dialog will open, enter the package name of one of the packages that you included in `mdm-invoked`.
-3. Verify the device information and select "Confirmed".
+3. Verify the device information and select "Confirm".
 
 When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
 
