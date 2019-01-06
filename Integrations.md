@@ -28,8 +28,24 @@ If a license tracked by the VPP token set up in SheetsMDM is assigned to the dev
 ```bash
 pkgbuild --identifier com.company.mdm_munki_install --nopayload --scripts "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/scripts" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg"
 productbuild --package "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg"
-mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg" -sign  -upload
+mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg" -sign "Developer ID Installer: Your Name (YOURID)" -upload
 ```
+
+```bash
+pkgbuild --identifier com.company.mdm_run_command --nopayload --scripts "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/scripts" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/mdm_run_command.pkg"
+productbuild --package "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/mdm_run_command.pkg" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/MDM_Invoked_Terminal_Command.pkg"
+mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/MDM_Invoked_Terminal_Command.pkg" -sign "Developer ID Installer: Your Name (YOURID)" -upload
+```
+
+That will build the signed distribution style packages that MDM needs, and upload them to the MicroMDM repo.
+
+Next, Munki must be configured to respond to the `MDM_Invoked_Munki_Software_Install.pkg`.
+1. Create a manifest in your Munki repo called `mdm-invoked`.
+2. Add any packages that you want to invoke via MDM to `Optional Installs`.
+
+You do not need to add the `mdm-invoked` manifest as an included manifest to any other manifest.
+
+The "Run Commands" menu item of the SheetsMDM interface has a command called "Invoke Munki Install".  When you run that command, you enter the package name of one of the packages that you included in `mdm-invoked`. When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
 
 ## Snipe-IT Integrations
 
