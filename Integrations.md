@@ -23,21 +23,15 @@ If a license tracked by the VPP token set up in SheetsMDM is assigned to the dev
    `cd ~/Documents`  
    `git clone https://github.com/jenjac/sheetsmdm-example.git`
 2. Open the `packages` directory at `~/Documents/sheetsmdm-example/packages`.
-3. Edit the `postinstall` files in each of the packages scripts directories and replace `YOUR_WEBAPP_URL` with the url of your SheetsMDM web app, and save the files. (The "Terminal Command" package will be used in a later integration)
-4. Generate a payload-free package for each of the items using these Terminal commands as an example:
+3. Edit the `postinstall` file in the scripts directory and replace `YOUR_WEBAPP_URL` with the url of your SheetsMDM web app, and save the file.
+4. Generate a payload-free package using these Terminal commands as an example:
 ```bash
 pkgbuild --identifier com.company.mdm_munki_install --nopayload --scripts "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/scripts" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg"
 productbuild --package "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/mdm_munki_install.pkg" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg"
 mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Munki Software Install/MDM_Invoked_Munki_Software_Install.pkg" -sign "Developer ID Installer: Your Name (YOURID)" -upload
 ```
 
-```bash
-pkgbuild --identifier com.company.mdm_run_command --nopayload --scripts "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/scripts" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/mdm_run_command.pkg"
-productbuild --package "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/mdm_run_command.pkg" "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/MDM_Invoked_Terminal_Command.pkg"
-mdmctl apply app -pkg "/Users/username/Documents/sheetsmdm-example/packages/MDM Invoked Terminal Command/MDM_Invoked_Terminal_Command.pkg" -sign "Developer ID Installer: Your Name (YOURID)" -upload
-```
-
-That will build the signed distribution style packages that MDM needs, and upload them to the MicroMDM repo.
+That will build the signed distribution style package that MDM needs, and upload it to the MicroMDM repo.
 
 Next, Munki must be configured to respond to the `MDM_Invoked_Munki_Software_Install.pkg`.
 1. Create a manifest in your Munki repo called `mdm-invoked`.
@@ -52,11 +46,9 @@ Now you are ready to test it out!
 
 When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
 
-## Run Terminal Command
-
 ## Other Integrations
-### Snipe-IT
-### Slack
-### IFTTT
-### Amazon Alexa
-### iOS Shortcuts
+* Snipe-IT
+* Slack
+* IFTTT
+* Amazon Alexa
+* iOS Shortcuts
