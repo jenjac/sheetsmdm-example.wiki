@@ -45,12 +45,17 @@ Next, Munki must be configured to respond to the `MDM_Invoked_Munki_Software_Ins
 
 You do not need to add the `mdm-invoked` manifest as an included manifest to any other manifest.
 
-The "Run Commands" menu item of the SheetsMDM interface has a command called "Invoke Munki Install".  When you run that command, you enter the package name of one of the packages that you included in `mdm-invoked`. When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
+Now you are ready to test it out!
+1. In your SheetsMDM spreadsheet select the "SheetsMDM" menu, then "Run Commands" and select "Invoke Munki Install".
+2. A dialog will open, enter the package name of one of the packages that you included in `mdm-invoked`.
+3. Verify the device information and select "Confirmed".
 
-## Snipe-IT Integrations
+When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pkg` on the selected client, which will run the postinstall script.  The script will pick up the desired Munki package name that you entered, and run the package.
+
+## Run Terminal Command
 
 ## Other Integrations
-### Run Terminal Command
+### Snipe-IT
 ### Slack
 ### IFTTT
 ### Amazon Alexa
