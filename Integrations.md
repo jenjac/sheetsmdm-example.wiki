@@ -54,4 +54,5 @@ When the command runs it will install the `MDM_Invoked_Munki_Software_Install.pk
 * Slack
 * IFTTT
 * Amazon Alexa
+* [Munki Control with Flask](https://joncrain.github.io/2018/11/01/micromdm_munki.html)
 * [iOS Shortcuts](https://wardsparadox.github.io/2018/09/20/force-a-dep-sync-from-your-phone/)
